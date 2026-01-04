@@ -1,6 +1,7 @@
-streamlit
-pandas
-numpy
-matplotlib
-mplsoccer
-statsbombpy
+streamlit==1.31.1
+pandas==2.0.3
+numpy==1.24.4
+matplotlib==3.7.3
+mplsoccer==1.2.4
+statsbombpy==1.12.0
+requests==2.31.0
